@@ -1,4 +1,4 @@
-<!-- GIF: upload file gif ke assets/banner.gif (jangan hotlink dari Pinterest) -->
+<!-- GIF: upload your gif to assets/banner.gif (do not hotlink from Pinterest) -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1128,100:3B6EF5&height=170&section=header&text=Hi%2C%20I'm%20Fiero&fontColor=CFE0FF&fontSize=44&fontAlignY=40&desc=Software%20Developer%20from%20Indonesia&descAlignY=62&descSize=16" width="100%" alt="Header"/>
@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=5CC8FF&center=true&vCenter=true&width=560&lines=Building+web+apps+and+learning+every+day;Laravel+%C2%B7+PHP+%C2%B7+Python;Still+Learning+%3B)" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=5CC8FF&center=true&vCenter=true&width=560&lines=Building+web+apps+and+learning+every+day;Laravel+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Python;Still+Learning+%3B)" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -24,15 +24,15 @@
 <h2 align="center">About Me</h2>
 
 <p align="center">
-  Saya Raffiero Yuza Musyaffa (Fiero), software developer dari Jakarta, Indonesia.<br/>
-  Suka membangun aplikasi web, mencoba teknologi baru, dan belajar setiap hari.
+  I'm Raffiero Yuza Musyaffa (Fiero), a university student and software developer from Indonesia.<br/>
+  I love building web applications, experimenting with new technologies, and learning every day.
 </p>
 
 <table align="center">
-  <tr><td>🌱</td><td>Sedang belajar <b>Laravel</b> dan <b>Python</b></td></tr>
-  <tr><td>💼</td><td>Mengerjakan proyek pribadi dan proyek sekolah untuk mengasah skill</td></tr>
-  <tr><td>🧩</td><td>Senang menyelesaikan masalah nyata lewat kode</td></tr>
-  <tr><td>🎨</td><td>Tertarik pada desain UI/UX dan proyek open-source</td></tr>
+  <tr><td>🌱</td><td>Currently learning <b>Laravel</b> and <b>Python</b></td></tr>
+  <tr><td>💼</td><td>Working on personal and university projects to sharpen my skills</td></tr>
+  <tr><td>🧩</td><td>I enjoy solving real-world problems through code</td></tr>
+  <tr><td>🎨</td><td>Interested in UI/UX design and open-source projects</td></tr>
 </table>
 
 <br/>
@@ -42,11 +42,11 @@
 <table align="center">
   <tr>
     <td align="right"><b>Languages</b></td>
-    <td>PHP · Python · HTML · CSS</td>
+    <td>PHP · JavaScript · Python · HTML · CSS</td>
   </tr>
   <tr>
     <td align="right"><b>Frameworks</b></td>
-    <td>Laravel · Bootstrap</td>
+    <td>Laravel · React · Express · Bootstrap</td>
   </tr>
   <tr>
     <td align="right"><b>Database</b></td>
@@ -60,39 +60,66 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,python,html,css,laravel,bootstrap,mysql,git,vscode,figma,postman&perline=11&theme=dark" alt="Skill icons"/>
+    <img src="https://skillicons.dev/icons?i=php,js,python,html,css,laravel,react,nodejs,express,bootstrap,mysql,git,vscode,figma,postman&perline=15&theme=dark" alt="Skill icons"/>
   </a>
 </p>
 
 <br/>
 
-<h2 align="center">Projects</h2>
+<h2 align="center">Featured Projects</h2>
 
 <table align="center">
   <tr>
-    <td><a href="https://github.com/SoftwareTheCore/basic-linktree-html"><b>basic-linktree-html</b></a></td>
-    <td>Tiruan LinkTree sederhana, bebas dipakai</td>
-    <td><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/></td>
+    <td width="30%" valign="top">
+      <h3><a href="https://github.com/SoftwareTheCore/KOLABORIN---gdgocitb">KOLABORIN</a></h3>
+      <sub>GDG on Campus ITB · STACK 2026</sub>
+    </td>
+    <td valign="top">
+      A campus platform prototype that connects students with study groups, organizations, events, communities, and study spots through an interactive map. Built for Case 1: Smarter Campus and Learning.
+      <ul>
+        <li>Study groups, Campus Radar with ratings, and organization verification</li>
+        <li>Events with QR tickets and check-in, community chat, points and leaderboard</li>
+      </ul>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+    </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/SoftwareTheCore/free-linktree-copy"><b>free-linktree-copy</b></a></td>
-    <td>Versi lain tiruan LinkTree</td>
-    <td><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/></td>
+    <td width="30%" valign="top">
+      <h3><a href="https://github.com/SoftwareTheCore/sapa-laravel">SAPA</a></h3>
+      <sub>Community Aspiration &amp; Complaint System</sub>
+    </td>
+    <td valign="top">
+      A digital platform for village administration offices where residents can submit reports, complaints, and aspirations quickly and transparently, with an AI chatbot powered by Langflow.
+      <ul>
+        <li>Quick reporting without login and real-time status tracking with unique ticket codes</li>
+        <li>Officer portal and a token-optimized AI chatbot proxied securely through Laravel</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"/>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/Langflow-3B6EF5?style=flat-square" alt="Langflow"/>
+    </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/SoftwareTheCore/Project-Web-School"><b>Project-Web-School</b></a></td>
-    <td>Proyek web untuk sekolah</td>
-    <td><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/SoftwareTheCore/Web1"><b>Web1</b></a></td>
-    <td>Latihan web pertama</td>
-    <td><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/SoftwareTheCore/Web2"><b>Web2</b></a></td>
-    <td>Latihan web kedua</td>
-    <td><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/></td>
+    <td width="30%" valign="top">
+      <h3><a href="https://github.com/SoftwareTheCore/Shoku-LaravelPT2">Shoku</a></h3>
+      <sub>Restaurant Reservation &amp; Pre-Order System</sub>
+    </td>
+    <td valign="top">
+      A web platform for restaurant table reservations and food pre-ordering, designed to prevent double booking and streamline operations for admins and staff.
+      <ul>
+        <li>Real-time table availability, reservation conflict prevention, and menu pre-orders</li>
+        <li>Admin dashboard for tables, menus, staff, reservations, and revenue reports</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"/>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
+    </td>
   </tr>
 </table>
 
